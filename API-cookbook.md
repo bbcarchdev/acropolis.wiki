@@ -6,6 +6,10 @@ All requests should be made via HTTP or HTTPS to the public API root, `http://ac
 
 Note that HTTPS headers not relevant to each specific kind of API call have been trimmed from requests and responses.
 
+## Contents
+
+* [Locate an item by identifier](#locate-an-item-by-identifier)
+
 ## Locate an item by identifier
 
 1. Ensure the identifier is encoded as a URI (for example, ISBNs should be expressed as `urn:isbn:` URIs).
@@ -38,10 +42,10 @@ This response is returned when the knowledge graph does not contain any informat
 HTTP/1.1 404 Not found
 ```
 
-### Bad request errors
+#### Bad request errors
 
 In the event of a bad request error, a `4xx` HTTP response (other than `404 Not found`) will be returned.
 
-### Server-side errors
+#### Server-side errors
 
 In the event of a server-side error, a `5xx` HTTP response will be returned.
