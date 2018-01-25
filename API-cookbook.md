@@ -12,8 +12,8 @@ Note that HTTPS headers not relevant to each specific kind of API call have been
 
 ## Locate an item by identifier
 
-1. Ensure the identifier is encoded as a URI (for example, ISBNs should be expressed as `urn:isbn:` URIs).
-2. Pass the URI as the `uri` query parameter to the root.
+1. Ensure the identifier is encoded as a URI (for example, ISBNs should be expressed as [`urn:isbn:`](https://www.iana.org/assignments/urn-formal/isbn) URIs).
+2. Pass the URI as the `uri` query parameter to the root, taking care to [URI-encode](https://en.wikipedia.org/wiki/Percent-encoding) the parameter value correctly.
 
 ### Request
 
